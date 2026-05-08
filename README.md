@@ -3,13 +3,11 @@
 A desktop GUI application for matrix multiplication, built with **C + GTK3**.  
 Dark terminal-inspired theme with dynamic input grids and real-time validation.
 
-![screenshot placeholder](screenshot.png)
 
 ## Features
 
 - Dynamic matrix input grids (up to 8×8)
 - Real-time dimension compatibility check
-- Clean dark theme via GTK CSS
 - Separated logic (`matrix.c`) from UI (`main.c`)
 
 ## Project Structure
@@ -22,42 +20,6 @@ matrix-gui/
 │   └── matrix.h    # Matrix struct and function declarations
 ├── Makefile
 └── README.md
-```
-
-## Dependencies
-
-- GCC
-- GTK3 development libraries
-
-**Ubuntu / Debian:**
-```bash
-sudo apt install build-essential libgtk-3-dev
-```
-
-**Fedora / RHEL:**
-```bash
-sudo dnf install gcc gtk3-devel
-```
-
-**Arch Linux:**
-```bash
-sudo pacman -S gcc gtk3
-```
-
-## Build & Run
-
-```bash
-# Build
-make
-
-# Run
-./matrix_gui
-
-# Or build and run in one step
-make run
-
-# Clean build artifacts
-make clean
 ```
 
 ## How to Use
